@@ -1,0 +1,24 @@
+[project]
+name = "itr-kursova"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "albumentations>=2.0.8",
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "pyyaml>=6.0.4",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+    "segmentation-models-pytorch>=0.6.0",
+    "stream-unzip>=0.0.101",
+    "tensorboard>=2.22.0",
+    "torch>=2.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
